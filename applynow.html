@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            font-family: Arial;
+            height: 100%;
+        }
+
+       table{
+            background:white;
+            margin-top:30px;
+            margin-bottom:30px;
+            border-collapse:collapse;
+            border:2px solid gold;
+        }
+
+        th{
+            background:linear-gradient(to right, deeppink, orangered);
+            color:white;
+        }
+
+        td{
+            padding:15px;
+        }
+
+        .inputclass{
+            width:95%;
+            padding:8px;
+            border:1px solid lightgray;
+            border-radius:5px;
+        }
+
+        button{
+            background:linear-gradient(to right, deeppink, red);
+            color:black;
+            padding:10px 20px;
+            border:none;
+            border-radius:20px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:deeppink;
+            color:white;
+        }
+    </style>
+</head>
+<body >
+              <center>
+              <form >
+                <table border="1" cellpadding="20" width="50%" align="center">
+                    <tr bgcolor="gold">
+                        <th colspan="2">
+                          <h1>Job Registration</h1>
+                        </th>
+                    </tr>
+                
+                <tr>
+                    <td>First name : </td>
+                    <td>
+                      <input type="text" name="fname" class="inputclass">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Last name : </td>
+                    <td> 
+                      <input type="text" name="lname" class="inputclass">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Phone no</td>
+                    <td> <input type="number" name="phone_no" class="inputclass"></td>
+                </tr>
+
+                <tr>
+                    <td>Email Id</td>
+                    <td> <input type="email" name="email" class="inputclass"></td>
+                </tr>
+
+                <tr>
+                    <td>Type  of Candidate :</td>
+                    <td>
+                        <input type="radio" name="toc" value="Experience"> Experience
+                        <input type="radio" name="toc" value="Fresher"> Fresher
+                    </td>
+                </tr>
+
+                <tr id="exp1">
+                    <td>Last Company Name</td>
+                    <td> <input type="text" name="cname" class="inputclass"></td>
+                </tr>
+
+                <tr id="exp2">
+                    <td>Last CTC</td>
+                    <td> <input type="number" name="ctc" class="inputclass"></td>
+                </tr>
+
+
+                <tr id="exp3">
+                    <td>Total years of exp</td>
+                    <td> 
+                      <input type="number" name="TYE" class="inputclass">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Local Address</td>
+                    <td>
+                        <textarea name="addresss" rows="4" cols="30" class="inputclass"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center"> 
+                       <button type="submit">Apply Now</button>
+                       <button type="reset" >Reset</button>
+                    </td>
+                </tr>
+                </table>
+
+              </form>
+              </center>
+</body>
+</html>

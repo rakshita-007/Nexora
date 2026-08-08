@@ -1,0 +1,640 @@
+<html>
+<head>
+	<title>Horizontal Menu Example</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	<style>
+	    body{
+	    	 margin: 0px;
+	    }
+		ul{
+            list-style-type: none;
+            margin: 0px;   /* to remove top space */
+            padding: 0px;  /* to remove left hand side space */
+            background:linear-gradient(to left, deeppink, orangered);
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+		}  
+		li a{
+			  text-decoration: none;  /* to remove underline of anchor rag  */
+              font-size: 20px;
+              color: white;
+              font-family: Arial;
+              padding: 10px 20px;
+              float: left;
+              /*float: right;*/
+		}
+		li a:hover{
+         color: gold;
+		}
+		.imgclass_home{
+			 border-radius: 250px;
+			  margin-left: 5px;
+		}
+		.imagedata{
+			 margin-left: 6%;
+			 margin-top: 50px;
+		}
+
+		.home_data{
+			  padding: 50px 30px;
+			  font-size: 18px;
+			  font-family: Arial;
+			  background:rgba(0, 0, 0, 0.1);
+		}
+		#member_hading{
+			  color: deeppink;
+			  font-style: italic;
+			  letter-spacing: 3px;
+			  word-spacing: 3px;
+			  text-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+		}
+
+		.serv{
+			   padding: 30px 30px;
+			   background: linear-gradient(to left,deeppink,orangered);
+			   color: white;
+			   font-size: 22px;
+			   border-radius: 10px 10px 200px 10px;
+			   border: 2px solid gold;
+			   width: 25%;
+			   text-align: center;
+			   display: inline-block;
+			   margin-left: 2%;
+			   animation-name: myservices;
+			   animation-duration:5s;
+			   animation-iteration-count: infinite;
+		}
+		@keyframes myservices
+		{
+			 from{
+			   background: linear-gradient(to left,deeppink,orangered);
+
+			 }
+			 50%{
+			   background: linear-gradient(to right,deeppink,purple);
+
+			 }
+			 to{
+			   background: linear-gradient(to left,orangered,deeppink);
+
+			 }
+		}
+
+     .jobblue, .jobgreen,.joborange,.jobdeeppink 
+     {
+     	  color: white;
+			  width: 23.33%;
+			  display: inline-block;
+			  text-align: center;
+			  margin-top: 20px;
+			  margin-left: 10px;
+			  border-radius: 50px;
+     }
+
+     	.jobdata
+     	{
+			  background: gold;
+			  padding: 30px 20px;
+			  color: black;
+			  font-size: 18px;
+			  font-family: Arial;
+		  }
+
+		.jobblue, .joborange, .jobgreen, .jobdeeppink{
+			  background: rgb(97, 194, 241);
+			  border-bottom-width: 50px;
+			  border-bottom-style: solid ;
+			  border-bottom-color:rgb(97, 194, 241);
+			}
+
+
+		.joborange{
+			  background:rgb(255, 156, 57);
+			}
+
+
+		.jobgreen{
+			   background:rgb(32, 183, 171);
+		
+		}
+
+		.jobdeeppink{
+			   background:hotpink;
+			   		}
+		.alljobs{
+			   background:rgba(0, 0, 0, 0.1);
+
+			   padding: 50px 10px;
+		}	
+
+		button{
+			 background:red;
+			 color: white;
+			 padding: 7px 10px;
+			 border-radius: 20px;
+			 border: none;
+			 font-size: 18px;
+		}   
+
+		.map_class{
+			padding: 20px 5px;
+      display: inline-block; 
+      width: 60%;
+      float: left;
+		}
+
+		.form_class{
+			padding: 20px 5px;
+      display: inline-block; 
+      width: 30%;
+		}
+
+		.inputclass{
+			padding: 7px;
+			width: 100%;
+			border-radius: 3px;
+		}
+
+		.footer{
+			padding: 100px 5px;
+      background:linear-gradient(to right bottom, deeppink, orangered) ;
+			color: white;
+			height: 300px;
+			text-align: center;
+		}
+
+		.fclass{
+			/*display: inline-block;*/
+			float: left;
+			width: 23%;
+			padding: 10px;
+			font-family: Arial;
+			font-size: 18px;
+		}
+
+		h3{
+			color: gold;
+		}
+
+		.anchor_footer{
+			text-decoration: none;
+			color: white;
+		}
+
+		#brandname{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: none;
+}
+
+    #brandname:hover{
+    color: white;
+    background: none;
+}
+   .row_aboutusdata{
+   	background: gold;
+   	display: inline-block;
+   	float: right;
+    }
+
+    .right_aboutus{
+    	padding: 10px;
+    	width: 40%;
+    	display: inline-block;
+    	letter-spacing: 2px;
+    	word-spacing: 2px;
+    	position: relative;
+    }
+
+    .client_image{
+    	border: 3px solid gold;
+			}
+
+			.skill{
+				margin-bottom: 10px;
+			}
+
+			.skill span{
+				display: block;
+				margin-bottom: 8px;
+				font-weight: 600;
+				height: 40px;
+			}
+
+			.progress{
+				width: 100%;
+				height: 18px;
+				background: #f1f1f1;
+				border-radius: 20px;
+				overflow: hidden;
+			}
+
+			.bar{
+				height: 100%;
+				color: white;
+				font-size: 12px;
+				font-weight: bold;
+				text-align: center;
+				line-height: 18px;
+				border-radius: 20px;
+				background: linear-gradient(90deg, #FF1493, #FF4500);
+			}
+
+			.client_data{
+				width: 45%;
+				display: inline-block;
+				
+			}
+
+			#ourclient, #aboutus{
+				padding: 100px 10px;
+			}
+
+	</style>
+</head>
+<body>
+
+	 <ul>
+	 	<li><a id="brandname" class="anchor_footer">Nexora Infotics</a></li>
+	 	<li><a href="#home_id" class="anchor_footer">Home</a></li>
+	 	<li><a href="#aboutus" class="anchor_footer">AboutUs</a></li>
+	 	<li><a href="#ourclient" class="anchor_footer">Our Client</a></li>
+	 	<li><a href="#services" class="anchor_footer">Services</a></li>
+	 	<li><a href="#product" class="anchor_footer">Product</a></li>
+	 	<li><a href="#career" class="anchor_footer">Career</a></li>
+	 	<li><a href="#contactus" class="anchor_footer">ContactUs</a></li>
+	 </ul>
+
+      <div id="home_id">
+      	  <img src="pics/emp.jpg" width="100%" height="600">
+      </div>
+      
+      <div id="aboutus">
+                   	    
+              <div class="home_data">
+              	 <h1 align="center" id="member_hading">
+           	        -: About Us :-
+           	     </h1>
+
+           	      <div class="row_aboutusdata">
+           	      	<img src="pics/product/emp.avif" height="600">
+           	      </div>
+
+           	      <div class="right_aboutus">
+
+      	      <p>
+                  Nexora Infotics is a professional software development company focused on innovation.
+                  We deliver high-quality digital solutions for businesses of all sizes.
+                  Our team consists of skilled developers, designers, and IT experts.
+                  We transform ideas into powerful and scalable software products.
+                  Our goal is to help businesses grow through technology.
+                  We provide reliable and cost-effective development services.
+                  We focus on creating user-friendly and efficient solutions.
+                  Our development process is modern, agile, and result-driven.
+                  We ensure high performance and security in every project.
+                  Client satisfaction is our top priority.
+                  We build strong and long-term relationships with clients.
+                  We deliver projects on time with quality assurance.
+                  We use the latest technologies and tools.
+                  We offer customized solutions based on busines
+                  We are committed to excellence and professionalism.
+                  We handle projects of all sizes and complexity.
+                  We aim to become a trusted technology partner.
+                  We deliver value-driven and impactful solutions.
+                  Nexora Infotics is your partner for digital growth.
+              </p>
+      	     </div>
+      	    </div> 
+
+             
+           <div class="imagedata">  
+           	      <h1 align="center" id="member_hading">
+           	        -: Dedicated Professional Team Members :-
+           	      </h1>
+      	      <img src="pics/3.jpg" width="250" height="250" class="imgclass_home">
+      	      <img src="pics/7.jpg" width="250" height="250" class="imgclass_home">
+      	      <img src="pics/8.jpg" width="250" height="250" class="imgclass_home">
+      	      <img src="pics/19.jpg" width="250" height="250" class="imgclass_home">
+           </div>
+      </div>
+
+      <div id="ourclient">
+      	<h1 align="center" id="member_hading">
+      		-: Our Client :-
+      	</h1>
+      	
+      	<div class="row">
+      		<div class="client_data">
+      			<img src="pics/product/OurClient1.jpg" width="90%" height="450">
+      		</div>
+
+
+      			<div class="client_data">
+      				<div class="skill">
+      					<span>USA</span>
+      					<div class="progress">
+      						<div class="bar" style="width:60%;">60%</div>
+      					</div>
+      				</div>
+
+
+      				<div class="skill">
+      					<span>Canada</span>
+      					<div class="progress">
+      						<div class="bar" style="width:80%;">80%</div>
+      					</div>
+      				</div>
+
+
+      				<div class="skill">
+      					<span>Germany</span>
+      					<div class="progress">
+      						<div class="bar" style="width:40%;">40%</div>
+      					</div>
+      				</div>
+
+
+      				<div class="skill">
+      					<span>Belgrade</span>
+      					<div class="progress">
+      						<div class="bar" style="width:30%;">30%</div>
+      					</div>
+      				</div>
+
+
+              <div class="skill">
+      					<span>Montenegro</span>
+      					<div class="progress">
+      						<div class="bar" style="width:60%;">60%</div>
+      					</div>
+      				</div>
+
+      			</div>
+      	</div>
+      </div>
+
+      
+      <div id="services">
+                   	    
+              <div class="home_data">
+              	 <h1 align="center" id="member_hading">
+           	        -: Our Services :-
+           	     </h1>
+
+      	       At Nexora Infotics, we provide innovative technology solutions designed to help businesses grow and succeed in the digital world. Our team specializes in creating modern, user-friendly, and efficient solutions tailored to meet the unique needs of our clients.
+
+              We offer a wide range of services including website design and development, custom software solutions, mobile application development, and cloud-based services. Our goal is to deliver high-quality products that enhance productivity, improve user experience, and support business growth.
+
+              In addition, we provide IT consulting, system maintenance, technical support, and digital transformation services to help organizations stay ahead in a rapidly changing technological landscape. With a commitment to innovation, reliability, and customer satisfaction, Nexora Infotics strives to be a trusted technology partner for businesses of all sizes. <br><br><br>
+
+      	          <p class="serv">SEO Services</p>
+      	          <p class="serv">Website Development</p>
+      	          <p class="serv">CRM Development</p>
+      	          <p class="serv">ERP Development</p>
+      	          <p class="serv">HRM Development</p>
+      	          <p class="serv">App Development</p>
+      	      </div> 
+      </div>
+
+
+      <div id="product">
+                   	    
+              <div class="home_data">
+              	 <h1 align="center" id="member_hading">
+           	        -: Our Product :-
+           	     </h1>
+
+           	 <img src="pics/product/crm.png" width="100%">
+               
+              <br><br><br>
+           	   Nexora Infotics offers a range of innovative products designed to simplify business operations and enhance digital experiences. Our products are built using modern technologies, ensuring reliability, security, and scalability for organizations of all sizes.
+
+We develop business management systems, web applications, mobile solutions, and customized software products that help improve efficiency and productivity. Each product is carefully designed to provide an intuitive user experience while meeting the specific needs of our clients.
+
+Our focus is on delivering high-quality products that solve real-world challenges and support business growth. Through continuous innovation and regular updates, Nexora Infotics ensures that our products remain effective, competitive, and ready for the future.   <br><br><br>
+      	       <img src="pics/product/cycle.png" width="100%">
+                          <br><br><br><br>
+
+      	     <center>
+              <img src="pics/product/app.png" width="280" height="300" class="imgclass_home">
+              <img src="pics/product/ecomm.png" width="280" height="300" class="imgclass_home">
+              <img src="pics/product/ERP.jpg" width="280" height="300" class="imgclass_home">
+              <img src="pics/product/crm2.jpg" width="280" height="300" class="imgclass_home">
+            </center>
+              </div>
+      </div>   <!--end of product-->
+
+        <!--start code of career-->
+        <div id="career">
+      	         
+   <center>
+     <img src="pics/product/team.jpg" width="60%" height="400">
+   </center>
+
+
+   <div class="alljobs">
+
+    <div class="jobblue">
+    	 <h3>Web Developer</h3>
+    	      <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+    
+    <div class="jobgreen">    
+    	 <h3>PHP Developer</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+
+    <div class="jobdeeppink">
+    	 <h3>Accountant</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 
+    </div>
+
+
+    <div class="joborange">
+    	 <h3>HR Executive</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+
+    <div class="jobblue">
+    	 <h3>Admin Executive</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+
+    <div class="jobgreen">
+    	 <h3>Sales Manager</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+
+    <div class="jobdeeppink">
+    	 <h3>BDE Executive</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+
+
+    <div class="joborange">
+    	 <h3>Marketing Executive</h3>
+    	 <div class="jobdata">
+
+    	      	   <strong>Exp : </strong> 2 to 5 Years <br><br>
+    	      	    <strong>Skill:</strong> HTML, JavaScript, CSS, jQuery, Bootstrap, React JS, AngularJS, and Vue.js. Strong communication skills with the ability to effectively handle client interactions, understand requirements, and deliver user-focused solutions. Experienced in building responsive, interactive, and modern web applications.
+                  <br><br>
+    	      		<button> <a href="applynow.html" class="anchor_footer">Apply Now</a> <span class="fa fa-angle-double-right"> </span></button>
+    	      </div> 	
+    </div>
+  </div> <!--end of all jobs-->
+</div>
+      <!--end code of career-->
+
+
+      <!--start of contact us -->
+
+      <div id="contactus">
+      	<h1 align="center" id="member_hading">
+           -: Contact Us :-
+        </h1>
+
+        <img src="pics/emp_grp.jpeg" width="100%">
+
+        <div class="map_class">
+        	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.682007400973!2d73.8213459751901!3d18.452741782627704!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2953eae06ed27%3A0xd9f5e3fd10fe2391!2sAnvistar%20ITS%20Private%20Limited!5e0!3m2!1sen!2sin!4v1780406583696!5m2!1sen!2sin" width="100%" height="350" style="border:3px solid lightgrey;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="form_class">
+        	        <table cellpadding="5" width="100%">
+        	        	<tr>
+        	        		<th>
+        	        			<h2>Contact Us</h2>
+        	        		</th>
+        	        	</tr>
+
+        		        <tr>
+        			        <td><input type="text" name="fname" placeholder="Enter First Name" class="inputclass"> </td>
+        		        </tr>
+
+        		        <tr>
+        			        <td><input type="text" name="lname" placeholder="Enter the Last Name" class="inputclass"> </td>
+        		        </tr>
+
+        		        <tr>
+        			        <td><input type="number" name="phoneno" placeholder="Enter Phone Number" class="inputclass"></td>
+        		        </tr>
+
+        		        <tr>
+        			        <td><input type="email" name="email" placeholder="Enter the Email" class="inputclass"> </td>
+        		        </tr>
+
+        		        <tr>
+        		        	<td>
+        		        		<textarea cols="50" rows="5" class="inputclass"></textarea>
+        		        	</td>
+        		        </tr>
+
+        		        <tr>
+        		        	<td>
+        		        		<button>Submit Message</button>
+        		        		<button>Reset</button>
+        		        	</td>
+        		        </tr>
+        	        </table>
+        </div>
+      </div>
+
+      <!--end of contact us -->
+
+      <div class="footer">
+      	<div class="fclass">
+      		<h3>Social media Link</h3>
+      		<p><a href="https://www.facebook.com/AnvistarITSPvtLtd/" class="anchor_footer"><span class="fa fa-facebook" ></span> facebook</a></p>
+      		<p><a href="https://www.instagram.com/" class="anchor_footer"><span class="fa fa-instagram"></span> Instagram</a></p>
+      		<p><a href="https://www.linkedin.com/jobs/" class="anchor_footer"><span class="fa fa-linkedin"></span> Linked In</a></p>
+      		<p><a href="https://web.whatsapp.com/" class="anchor_footer"><span class="fa fa-whatsapp"></span> WhatsApp</a></p>
+      	</div>
+
+      	<div class="fclass">
+      		<h3>Quick Link</h3>
+      		<p><a href="#home_id" class="anchor_footer">Home</a></p>
+      		<p><a href="#aboutus" class="anchor_footer">AboutUs</a></p>
+      		<p><a href="#services" class="anchor_footer">Services</a></p>
+      		<p><a href="#product" class="anchor_footer">Product</a></p>
+      		<p><a href="#career" class="anchor_footer">Career</a></p>
+      		<p><a href="#contactus" class="anchor_footer">ContactUs</a></p>
+      	</div>
+
+      	<div class="fclass">
+      		<h3>Register Address</h3>
+      		2<sup>nd</sup> Floor, Gurukrupa Building, Manaji Nagar, Narhe, Pune.
+      		<br> Maharashtra Pin Code : 444041, India
+      		<p><strong><font color="gold"> <span class="fa fa-clock-o"> </span> Working Hours :</font></strong> <br> 10:00am to 6:00pm</p>
+
+      		<p><strong><font color="gold"> <span class="fa fa-phone"> </span> Contact No :</font></strong><br> +91 9975612589 | 7382234684 </p>
+
+      		<p> <strong><font color="gold"> <span class="fa fa-envelope"></span> Email</font></strong> : info@aristan.com</p>
+      	</div>
+
+      	<div class="fclass">
+      		<h3>Corporate Address</h3>
+      		4<sup>th</sup> Floor, Ashok Building, Shivaji Nagar, Deccan, Pune.
+      		<br> Maharashtra Pin Code : 444046, India
+      		<p><strong><font color="gold"> <span class="fa fa-clock-o"> </span> Working Hours :</font></strong> <br> 10:00am to 6:00pm</p>
+
+      		<p><strong><font color="gold"> <span class="fa fa-phone"></span> Contact No :</font></strong><br> +91 9975612580 | 7382234688 </p>
+
+      		<p> <strong><font color="gold"> <span class="fa fa-envelope"></span> Email</font></strong> : careers@aristan.com</p>
+      	</div>
+      </div>
+
+</body>
+</html>
